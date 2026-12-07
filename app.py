@@ -4,7 +4,7 @@ import streamlit as st
 
 st.set_page_config(page_title="Loan Approval Predictor")
 
-CUTOFF = 0.5  # change this if you chose a different cutoff in your notebook (e.g., 0.65)
+CUTOFF = 0.65
 
 @st.cache_resource
 def load_model():
